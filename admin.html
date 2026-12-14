@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Area Riservata · Sofia Evral – Gestione Portfolio</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#F4EFE6">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Courier+Prime:wght@400;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin-body">
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Topbar -->
+  <header class="admin-topbar">
+    <div class="container admin-topbar__inner">
+      <div class="admin-brand">
+        <a href="index.html" aria-label="Torna al portfolio pubblico">
+          <svg width="34" height="40" viewBox="0 0 140 164" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <ellipse cx="70" cy="82" rx="54" ry="70" stroke="#4C6356" stroke-width="2.4"/>
+            <path d="M67 60 C62 53, 47 54, 46 65 C45 75, 67 78, 66 91 C65 103, 47 104, 41 96" stroke="#4C6356" stroke-width="3" stroke-linecap="round"/>
+            <path d="M97 58 C88 54, 76 58, 76 69 C76 78, 86 80, 92 79 M76 79 C75 94, 83 103, 98 99" stroke="#4C6356" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </a>
+        <div>
+          <div class="admin-brand__title">Sofia Evral · Atelier CMS</div>
+          <div class="admin-brand__tag">Gestione Opere senza Server</div>
+        </div>
+      </div>
+
+      <div class="admin-topbar__actions">
+        <span class="mode-badge is-hidden" id="modeBadge">
+          <span class="mode-badge__dot" aria-hidden="true"></span>
+          <span id="modeBadgeText">Connesso</span>
+        </span>
+        <a href="index.html" class="admin-btn admin-btn--secondary admin-btn--sm">Vedi Sito</a>
+        <button type="button" class="admin-btn admin-btn--secondary admin-btn--sm is-hidden" id="logoutBtn">Disconnetti</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 1. Auth Screen -->
+  <main class="auth-screen" id="authScreen">
+    <section class="auth-card" aria-labelledby="authTitle">
+      <span class="micro-label">Accesso Riservato</span>
+      <h1 class="auth-card__title" id="authTitle">Benvenuta, Sofia</h1>
+      <p class="auth-card__desc">
+        Inserisci il tuo <strong>GitHub Fine-Grained Token</strong> per aggiungere, riordinare o rimuovere opere direttamente sul sito pubblico. Il token resta salvato solo sul tuo dispositivo.
+      </p>
+
+      <form class="form-stack" id="authForm">
+        <div class="form-row">
+          <label class="field">
+            <span class="field__label">Account GitHub (Owner)</span>
+            <input type="text" class="field__input" id="ghOwner" placeholder="es. nicolavianello" required autocomplete="username">
+          </label>
+          <label class="field">
+            <span class="field__label">Repository</span>
+            <input type="text" class="field__input" id="ghRepo" value="sofia-evral-uncinetto" required>
+          </label>
+        </div>
+
+        <label class="field">
+          <span class="field__label">Fine-Grained Personal Access Token</span>
+          <input type="password" class="field__input" id="ghToken" placeholder="github_pat_..." required autocomplete="current-password">
+          <span class="field__hint">Permesso richiesto: Contents (Read and write) solo su questa repository.</span>
+        </label>
+
+        <button type="submit" class="admin-btn admin-btn--primary" id="connectBtn">
+          Accedi con GitHub
+        </button>
+      </form>
+
+      <div class="auth-divider">oppure</div>
+
+      <button type="button" class="admin-btn admin-btn--secondary" id="demoModeBtn" style="width:100%">
+        Prova in Modalità Demo Locale
+      </button>
+      <p class="field__hint" style="margin-top:0.65rem;text-align:center;">
+        La Modalità Demo salva temporaneamente nel tuo browser per testare il CMS senza token GitHub.
+      </p>
+    </section>
+  </main>
+
+  <!-- 2. CMS Dashboard -->
+  <main class="admin-main is-hidden" id="dashboardScreen">
+    <div class="container admin-grid">
+      <!-- Left: Add New Work Form -->
+      <section class="admin-panel" aria-labelledby="addWorkTitle">
+        <span class="micro-label">Nuova Creazione</span>
+        <h2 class="admin-panel__title" id="addWorkTitle">Aggiungi un'Opera</h2>
+        <p class="admin-panel__sub">La foto viene ridimensionata e compressa automaticamente prima della pubblicazione.</p>
+
+        <form class="form-stack" id="addWorkForm">
+          <label class="field">
+            <span class="field__label">Titolo dell'opera *</span>
+            <input type="text" class="field__input" id="workTitle" placeholder="es. Scialle Brezza di Salvia" required maxlength="90">
+          </label>
+
+          <div class="form-row">
+            <label class="field">
+              <span class="field__label">Categoria *</span>
+              <select class="field__select" id="workCategory" required>
+                <option value="Scialli & Top">Scialli &amp; Top</option>
+                <option value="Capi">Capi</option>
+                <option value="Accessori">Accessori</option>
+                <option value="Pezzi Unici">Pezzi Unici</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span class="field__label">Tempo di lavorazione</span>
+              <input type="text" class="field__input" id="workHours" placeholder="es. 18 ore" maxlength="40">
+            </label>
+          </div>
+
+          <label class="field">
+            <span class="field__label">Materiali e filato</span>
+            <input type="text" class="field__input" id="workMaterials" placeholder="es. Cotone biologico 100%" maxlength="140">
+          </label>
+
+          <label class="field">
+            <span class="field__label">Nota poetica / Descrizione *</span>
+            <textarea class="field__textarea" id="workDescription" placeholder="Racconta la luce, la sensazione al tatto o l'ispirazione dietro questo pezzo..." required maxlength="600"></textarea>
+          </label>
+
+          <label class="field">
+            <span class="field__label">Stile cornice in galleria</span>
+            <select class="field__select" id="workStyle">
+              <option value="polaroid">Polaroid con washi tape</option>
+              <option value="torn">Carta cotone strappata</option>
+            </select>
+          </label>
+
+          <div class="field">
+            <span class="field__label">Fotografia dell'opera *</span>
+            <div class="dropzone" id="dropzone">
+              <input type="file" id="workPhotoInput" accept="image/*" aria-label="Carica fotografia opera">
+              <div class="dropzone__title">Trascina qui la foto oppure clicca</div>
+              <div class="dropzone__meta">Ottimizzata automaticamente (max 1400px · WebP/JPEG leggero)</div>
+            </div>
+
+            <div class="upload-preview is-hidden" id="uploadPreview">
+              <img src="" alt="Anteprima foto compressa" id="uploadPreviewImg">
+              <div class="upload-preview__info">
+                <strong id="uploadPreviewName">immagine.webp</strong>
+                <span id="uploadPreviewMeta"></span>
+              </div>
+              <button type="button" class="admin-btn admin-btn--secondary admin-btn--sm" id="clearPhotoBtn">Rimuovi</button>
+            </div>
+          </div>
+
+          <button type="submit" class="admin-btn admin-btn--primary" id="publishBtn">
+            Pubblica Opera
+          </button>
+        </form>
+      </section>
+
+      <!-- Right: Existing Works Manager -->
+      <section class="admin-panel" aria-labelledby="manageWorksTitle">
+        <div class="works-admin-header">
+          <div>
+            <span class="micro-label">Archivio Attuale</span>
+            <h2 class="admin-panel__title" id="manageWorksTitle">Opere Pubblicate</h2>
+          </div>
+          <span class="works-count" id="worksCount">0 opere</span>
+        </div>
+
+        <div id="demoResetWrap" class="is-hidden" style="margin-bottom:1rem;">
+          <button type="button" class="admin-btn admin-btn--secondary admin-btn--sm" id="resetDemoBtn">
+            Ripristina opere iniziali di esempio
+          </button>
+        </div>
+
+        <div class="works-admin-list" id="worksAdminList" aria-live="polite">
+          <!-- Popolato da js/admin.js -->
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Delete Confirmation Modal -->
+  <div class="modal-overlay" id="deleteModal" hidden role="dialog" aria-modal="true" aria-labelledby="deleteModalTitle">
+    <div class="modal-box">
+      <h3 class="modal-box__title" id="deleteModalTitle">Eliminare quest'opera?</h3>
+      <p class="modal-box__text" id="deleteModalText">
+        L'opera verrà rimossa dal portfolio pubblico. Questa azione non può essere annullata.
+      </p>
+      <div class="modal-box__actions">
+        <button type="button" class="admin-btn admin-btn--secondary admin-btn--sm" id="cancelDeleteBtn">Annulla</button>
+        <button type="button" class="admin-btn admin-btn--danger admin-btn--sm" id="confirmDeleteBtn">Elimina definitivamente</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>

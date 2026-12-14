@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sofia Evral – Ricamo all'uncinetto</title>
+  <meta name="description" content="Opere uniche di ricamo all'uncinetto fatte a mano con filati naturali, tempo, dedizione e amore. Portfolio artigianale di Sofia Evral.">
+  <meta name="theme-color" content="#F4EFE6">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Sofia Evral – Ricamo all'uncinetto">
+  <meta property="og:description" content="Ogni punto è un sussurro, ogni trama è un'emozione che resta.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/hero-crochet.jpg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <!-- Paper Grain Texture Overlay -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Shared SVG Clip Paths (Torn Cotton Paper Edge) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <clipPath id="torn-paper-clip" clipPathUnits="objectBoundingBox">
+        <path d="M0.02,0.015 L0.08,0.008 L0.15,0.016 L0.23,0.006 L0.31,0.014 L0.4,0.005 L0.49,0.013 L0.58,0.007 L0.67,0.015 L0.76,0.006 L0.85,0.014 L0.93,0.008 L0.985,0.016
+                 L0.992,0.09 L0.984,0.18 L0.994,0.28 L0.986,0.38 L0.995,0.49 L0.985,0.6 L0.994,0.71 L0.986,0.82 L0.992,0.92 L0.984,0.986
+                 L0.91,0.994 L0.82,0.985 L0.73,0.995 L0.64,0.986 L0.54,0.993 L0.45,0.985 L0.35,0.994 L0.26,0.986 L0.17,0.993 L0.08,0.985 L0.018,0.99
+                 L0.008,0.91 L0.016,0.81 L0.006,0.7 L0.015,0.59 L0.007,0.48 L0.016,0.37 L0.006,0.26 L0.015,0.15 L0.009,0.06 Z"/>
+      </clipPath>
+    </defs>
+  </svg>
+
+  <!-- Custom Magnetic Cursor (Desktop Only) -->
+  <div class="custom-cursor" id="customCursor" aria-hidden="true">
+    <span class="custom-cursor__label">Esplora</span>
+  </div>
+
+  <!-- Preloader / Hero Reveal -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <svg class="preloader__logo" viewBox="0 0 140 164" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Thin Botanical Oval -->
+        <ellipse class="draw-stroke" cx="70" cy="82" rx="54" ry="70" stroke-width="1.15"/>
+        <!-- Top Botanical Sprig -->
+        <path class="draw-stroke" d="M70 12 C67 5, 60 3, 55 5 M70 12 C73 5, 80 3, 85 5 M70 12 L70 2" stroke-width="1.05"/>
+        <path class="draw-stroke" d="M40 24 C34 21, 29 22, 26 27 M40 24 C37 30, 32 32, 27 31" stroke-width="1"/>
+        <!-- Bottom Botanical Sprig -->
+        <path class="draw-stroke" d="M100 140 C106 143, 111 142, 114 137 M100 140 C103 134, 108 132, 113 133" stroke-width="1"/>
+        <!-- Monogram S -->
+        <path class="draw-stroke" d="M67 60 C62 53, 47 54, 46 65 C45 75, 67 78, 66 91 C65 103, 47 104, 41 96" stroke-width="1.6"/>
+        <!-- Monogram E -->
+        <path class="draw-stroke" d="M97 58 C88 54, 76 58, 76 69 C76 78, 86 80, 92 79 M76 79 C75 94, 83 103, 98 99" stroke-width="1.6"/>
+      </svg>
+      <div class="preloader__wordmark" id="preloaderWordmark">
+        <span class="preloader__name">Sofia Evral</span>
+        <span class="preloader__sub">Ricamo all'uncinetto</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll-Driven Botanical Thread SVG -->
+  <div class="botanical-thread" aria-hidden="true">
+    <svg viewBox="0 0 90 900" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path id="scrollThreadPath"
+            d="M46 0 C68 78, 22 145, 48 225 C74 305, 18 375, 45 455 C72 535, 20 610, 48 695 C70 765, 32 830, 46 900"
+            stroke="#7F9689" stroke-width="1.2" stroke-linecap="round"/>
+      <!-- Delicate leaves along the thread -->
+      <path class="thread-leaf" d="M46 180 C62 172, 72 162, 75 152 C64 155, 52 164, 46 180 Z" stroke="#7F9689" stroke-width="0.9" fill="#D5DDD6" fill-opacity="0.45"/>
+      <path class="thread-leaf" d="M42 368 C26 359, 16 349, 14 338 C25 342, 36 352, 42 368 Z" stroke="#7F9689" stroke-width="0.9" fill="#D5DDD6" fill-opacity="0.45"/>
+      <path class="thread-leaf" d="M48 565 C65 556, 76 544, 79 532 C66 537, 55 548, 48 565 Z" stroke="#7F9689" stroke-width="0.9" fill="#D5DDD6" fill-opacity="0.45"/>
+      <path class="thread-leaf" d="M43 760 C27 751, 17 740, 15 728 C26 733, 37 744, 43 760 Z" stroke="#7F9689" stroke-width="0.9" fill="#D5DDD6" fill-opacity="0.45"/>
+    </svg>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a href="#top" class="brand" aria-label="Sofia Evral – Ricamo all'uncinetto, torna in cima">
+        <svg class="brand__monogram" viewBox="0 0 140 164" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <ellipse cx="70" cy="82" rx="54" ry="70" stroke="currentColor" stroke-width="2"/>
+          <path d="M70 12 C67 5, 60 3, 55 5 M70 12 C73 5, 80 3, 85 5 M70 12 L70 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M40 24 C34 21, 29 22, 26 27 M40 24 C37 30, 32 32, 27 31" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M100 140 C106 143, 111 142, 114 137 M100 140 C103 134, 108 132, 113 133" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M67 60 C62 53, 47 54, 46 65 C45 75, 67 78, 66 91 C65 103, 47 104, 41 96" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M97 58 C88 54, 76 58, 76 69 C76 78, 86 80, 92 79 M76 79 C75 94, 83 103, 98 99" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__title">Sofia Evral</span>
+          <span class="brand__subtitle">Ricamo all'uncinetto</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigazione principale">
+        <a href="#opere" class="nav-link">Opere</a>
+        <a href="#ispirazioni" class="nav-link">Ispirazioni</a>
+        <a href="#artigiana" class="nav-link">L'Artigiana</a>
+        <a href="#contatti" class="nav-link">Contatti</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMobile" aria-label="Apri menu di navigazione">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay -->
+  <nav class="nav-mobile" id="navMobile" aria-label="Menu mobile" aria-hidden="true">
+    <a href="#opere" class="nav-mobile__link">Opere</a>
+    <a href="#ispirazioni" class="nav-mobile__link">Ispirazioni</a>
+    <a href="#artigiana" class="nav-mobile__link">L'Artigiana</a>
+    <a href="#contatti" class="nav-mobile__link">Contatti</a>
+  </nav>
+
+  <main id="top">
+    <!-- 1. Hero Section -->
+    <section class="hero" aria-label="Introduzione">
+      <div class="hero__backdrop">
+        <img src="assets/images/hero-crochet.jpg" alt="Merletto all'uncinetto in cotone avorio e verde salvia adagiato su lino grezzo con uncinetto in legno" class="hero__bg-img" id="heroImg">
+        <div class="hero__veil" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero__content">
+        <span class="hero__eyebrow" data-hero-reveal>Atelier Tessile · Fatto a Mano in Italia</span>
+        <h1 class="hero__title" data-hero-reveal>
+          Ogni punto è un <em>sussurro</em>,<br>
+          ogni trama è un'emozione che resta.
+        </h1>
+        <p class="hero__subtitle" data-hero-reveal>Sofia Evral — Ricamo all'uncinetto</p>
+        <div class="hero__actions" data-hero-reveal>
+          <a href="#opere" class="btn btn--primary">Esplora le Opere</a>
+          <a href="#ispirazioni" class="btn btn--ghost">Il Manifesto</a>
+        </div>
+      </div>
+
+      <a href="#ispirazioni" class="scroll-indicator" aria-label="Scorri verso il basso">
+        <span class="scroll-indicator__text">Scorri</span>
+        <span class="scroll-indicator__line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- 2. Sezione Ispirazioni (Manifesto) -->
+    <section class="manifesto" id="ispirazioni" aria-labelledby="manifestoHeading">
+      <div class="container manifesto__grid">
+        <div>
+          <span class="micro-label">Ispirazioni · Manifesto</span>
+          <h2 class="manifesto__heading" id="manifestoHeading">
+            Un gesto antico che custodisce il <em>tempo lento</em> della materia.
+          </h2>
+          <p class="manifesto__lead">
+            Ogni creazione nasce da filati naturali non forzati — lino grezzo, cotone biologico, sfumature di salvia — lavorati a mano libera senza fretta, lasciando che la tensione del filo racconti la sua storia irripetibile.
+          </p>
+
+          <figure class="paper-slip" data-parallax="0.12">
+            <blockquote class="paper-slip__quote">
+              “Fili che sfiorano la pelle, pensieri che restano, bellezza che parla sottovoce.”
+            </blockquote>
+            <figcaption class="paper-slip__meta">Appunto d'atelier · N. 01</figcaption>
+          </figure>
+        </div>
+
+        <div class="keywords-board">
+          <ol class="keywords-list" aria-label="Le sei parole chiave del manifesto">
+            <li class="keyword-item">
+              <span class="keyword-item__num">01</span>
+              <span class="keyword-item__word">natura</span>
+              <span class="keyword-item__note">fibre vive, luce del mattino</span>
+            </li>
+            <li class="keyword-item">
+              <span class="keyword-item__num">02</span>
+              <span class="keyword-item__word">memoria</span>
+              <span class="keyword-item__note">punti tramandati a voce</span>
+            </li>
+            <li class="keyword-item">
+              <span class="keyword-item__num">03</span>
+              <span class="keyword-item__word">femminilità</span>
+              <span class="keyword-item__note">grazia lieve e autentica</span>
+            </li>
+            <li class="keyword-item">
+              <span class="keyword-item__num">04</span>
+              <span class="keyword-item__word">lentezza</span>
+              <span class="keyword-item__note">ore di respiro e ascolto</span>
+            </li>
+            <li class="keyword-item">
+              <span class="keyword-item__num">05</span>
+              <span class="keyword-item__word">imperfezione</span>
+              <span class="keyword-item__note">firma viva della mano</span>
+            </li>
+            <li class="keyword-item">
+              <span class="keyword-item__num">06</span>
+              <span class="keyword-item__word">bellezza sottile</span>
+              <span class="keyword-item__note">ciò che sussurra e dura</span>
+            </li>
+          </ol>
+
+          <!-- Delicate Botanical Line Illustration -->
+          <svg class="botanical-sketch botanical-sketch--manifesto" data-parallax="-0.15" viewBox="0 0 180 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M92 212 C88 160, 96 112, 114 42" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+            <path d="M94 166 C66 154, 48 136, 40 116 C64 120, 82 138, 94 166 Z" stroke="currentColor" stroke-width="1.1"/>
+            <path d="M98 128 C126 116, 146 98, 158 76 C132 82, 112 100, 98 128 Z" stroke="currentColor" stroke-width="1.1"/>
+            <path d="M105 90 C80 76, 66 56, 60 34 C82 42, 98 62, 105 90 Z" stroke="currentColor" stroke-width="1.1"/>
+            <path d="M114 42 C122 26, 134 16, 146 12 C136 26, 126 36, 114 42 Z" stroke="currentColor" stroke-width="1.1"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Galleria Opere (Dinamica da data/works.json) -->
+    <section class="gallery" id="opere" aria-labelledby="galleryHeading">
+      <div class="container">
+        <div class="gallery__header">
+          <div>
+            <span class="micro-label">Archivio · Collezione</span>
+            <h2 class="gallery__title" id="galleryHeading">
+              Le <em>Opere</em>
+            </h2>
+          </div>
+
+          <div class="gallery__filters" role="tablist" aria-label="Filtra opere per categoria" id="galleryFilters">
+            <button type="button" class="filter-pill is-active" data-category="Tutti" role="tab" aria-selected="true">Tutti</button>
+            <button type="button" class="filter-pill" data-category="Capi" role="tab" aria-selected="false">Capi</button>
+            <button type="button" class="filter-pill" data-category="Scialli & Top" role="tab" aria-selected="false">Scialli &amp; Top</button>
+            <button type="button" class="filter-pill" data-category="Accessori" role="tab" aria-selected="false">Accessori</button>
+            <button type="button" class="filter-pill" data-category="Pezzi Unici" role="tab" aria-selected="false">Pezzi Unici</button>
+          </div>
+        </div>
+
+        <div id="demoNotice" class="demo-banner" hidden>
+          <span>Stai visualizzando le modifiche salvate in <strong>Modalità Demo Locale</strong> sul tuo browser.</span>
+          <a href="admin.html" class="footer__link">Torna al CMS</a>
+        </div>
+
+        <div class="works-grid" id="worksGrid" aria-live="polite">
+          <!-- Popolato dinamicamente da js/main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Sezione L'Artigiana -->
+    <section class="artisan" id="artigiana" aria-labelledby="artisanHeading">
+      <div class="container artisan__grid">
+        <div class="artisan__visual">
+          <div class="artisan__frame">
+            <div class="artisan__photo-wrap" data-reveal-image>
+              <img src="assets/images/artisan-hands.jpg" alt="Mani dell'artigiana Sofia Evral mentre lavorano all'uncinetto un filato in cotone avorio e verde salvia" class="artisan__photo" loading="lazy">
+            </div>
+            <p class="artisan__caption">Atelier Sofia Evral</p>
+          </div>
+
+          <aside class="artisan__floating-note" data-parallax="0.14" aria-label="Citazione artigianale">
+            <p>“La bellezza sta nei dettagli che richiedono tempo.”</p>
+          </aside>
+        </div>
+
+        <div class="artisan__story">
+          <span class="micro-label">L'Artigiana · Storia</span>
+          <h2 class="artisan__title" id="artisanHeading">
+            Dietro ogni trama c'è un <em>ritmo umano</em>.
+          </h2>
+          <blockquote class="artisan__quote">
+            “Mani che creano, anima che resta.”
+          </blockquote>
+          <p class="artisan__text">
+            Sono Sofia. Lavoro all'uncinetto ascoltando il passo delle stagioni, scegliendo fibre pure che rispettano la pelle e la terra. Non esistono due pezzi identici: ogni maglia porta la memoria della luce di quel giorno, della calma e della cura con cui è stata intrecciata.
+          </p>
+          <p class="artisan__text">
+            Realizzo capi, scialli, accessori e opere tessili su misura o in piccole edizioni uniche. Se un pezzo ti parla, possiamo immaginarlo insieme nella tonalità e nella misura che senti più tua.
+          </p>
+
+          <div class="artisan__signature">
+            <span class="artisan__sign-name">Sofia Evral</span>
+            <span class="artisan__sign-role">Artigiana del Filo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5. Footer -->
+  <footer class="site-footer" id="contatti">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <span class="micro-label">Contatti · Su Misura</span>
+          <p class="footer__claim">
+            Opere uniche, fatte a mano, con tempo, dedizione e amore.
+          </p>
+        </div>
+
+        <div class="footer__contacts">
+          <a href="mailto:ciao@sofiaevral.it" class="footer__link" id="footerEmail">ciao@sofiaevral.it</a>
+          <a href="https://instagram.com/sofiaevral.uncinetto" target="_blank" rel="noopener noreferrer" class="footer__link" id="footerInstagram">Instagram · @sofiaevral.uncinetto</a>
+          <a href="https://wa.me/393400000000?text=Ciao%20Sofia%2C%20vorrei%20ricevere%20informazioni%20sulle%20tue%20creazioni%20all%27uncinetto." target="_blank" rel="noopener noreferrer" class="footer__link" id="footerWhatsapp">Scrivimi su WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>&copy; <span id="currentYear">2026</span> Sofia Evral – Ricamo all'uncinetto</span>
+        <a href="admin.html" class="footer__admin-link" title="Accedi al pannello di gestione opere">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+          <span>Area Riservata</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Editorial Drawer / Lightbox -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="work-drawer" id="workDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+    <div class="work-drawer__top">
+      <span class="micro-label" id="drawerCategory">Opera</span>
+      <button type="button" class="work-drawer__close" id="drawerClose" aria-label="Chiudi scheda opera">
+        Chiudi &times;
+      </button>
+    </div>
+
+    <div class="work-drawer__content">
+      <div class="work-drawer__photo-box" id="drawerZoomTrigger" role="button" tabindex="0" aria-label="Ingrandisci fotografia">
+        <img src="" alt="" class="work-drawer__photo" id="drawerImg">
+        <span class="work-drawer__zoom-hint">Ingrandisci +</span>
+      </div>
+
+      <div>
+        <h3 class="work-drawer__title" id="drawerTitle"></h3>
+      </div>
+
+      <p class="work-drawer__desc" id="drawerDesc"></p>
+
+      <div class="work-drawer__specs">
+        <div>
+          <span class="spec-label">Filato &amp; Materiali</span>
+          <span class="spec-value" id="drawerMaterials"></span>
+        </div>
+        <div>
+          <span class="spec-label">Ore di lavorazione</span>
+          <span class="spec-value" id="drawerHours"></span>
+        </div>
+      </div>
+
+      <div class="work-drawer__cta">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn--primary" id="drawerWhatsappBtn">
+          Richiedi informazioni su questo pezzo
+        </a>
+        <a href="#" class="work-drawer__cta-secondary" id="drawerEmailBtn">
+          Oppure scrivi via email
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Fullscreen Zoom Lightbox -->
+  <div class="zoom-modal" id="zoomModal" role="dialog" aria-modal="true" aria-label="Immagine ingrandita" aria-hidden="true">
+    <img src="" alt="" id="zoomModalImg">
+  </div>
+
+  <!-- Libraries via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+
+  <!-- Main Portfolio Module -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

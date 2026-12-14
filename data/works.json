@@ -1,0 +1,76 @@
+{
+  "updatedAt": "2026-12-14T17:00:00.000Z",
+  "contact": {
+    "email": "ciao@sofiaevral.it",
+    "whatsapp": "393400000000",
+    "instagram": "https://instagram.com/sofiaevral.uncinetto"
+  },
+  "works": [
+    {
+      "id": "scialle-rugiada",
+      "title": "Scialle Rugiada",
+      "category": "Scialli & Top",
+      "description": "Un abbraccio leggero come la prima luce del mattino sul prato. Trafori a foglia lavorati punto dopo punto per seguire il respiro delle spalle, con una caduta morbida che custodisce il silenzio dei giorni lenti.",
+      "materials": "Cotone biologico pettinato 70%, Lino grezzo 30%",
+      "hours": "26 ore",
+      "image": "assets/works/scialle-rugiada.jpg",
+      "style": "polaroid",
+      "createdAt": "2026-11-28"
+    },
+    {
+      "id": "cardigan-nebbia",
+      "title": "Cardigan Nebbia d'Alba",
+      "category": "Capi",
+      "description": "Trama ariosa in verde salvia polveroso e avena naturale. Pensato per essere indossato sopra il lino nelle sere di fine estate, quando il vento porta con sé il profumo delle erbe selvatiche.",
+      "materials": "Cotone organico GOTS 100%, bottoni in madreperla naturale",
+      "hours": "42 ore",
+      "image": "assets/works/cardigan-nebbia.jpg",
+      "style": "torn",
+      "createdAt": "2026-11-15"
+    },
+    {
+      "id": "borsa-lino-selvatico",
+      "title": "Borsa Lino Selvatico",
+      "category": "Accessori",
+      "description": "Intreccio scultoreo ma docile al tatto, ispirato ai cestini di raccolta nei giardini d'erbario. Il cordino di lino non sbiancato acquista carattere con il tempo, diventando più morbido ad ogni stagione.",
+      "materials": "Cordino di lino grezzo 100%, dettagli in cotone salvia",
+      "hours": "18 ore",
+      "image": "assets/works/borsa-lino-selvatico.jpg",
+      "style": "polaroid",
+      "createdAt": "2026-10-30"
+    },
+    {
+      "id": "top-petalo",
+      "title": "Top Petalo d'Avorio",
+      "category": "Scialli & Top",
+      "description": "Motivi botanici sospesi tra pieni e vuoti, cuciti invisibilmente a mano come un antico merletto di famiglia reinterpretato in chiave contemporanea. Delicato sulla pelle, essenziale nella silhouette.",
+      "materials": "Filato di cotone biologico mercerizzato naturale 100%",
+      "hours": "22 ore",
+      "image": "assets/works/top-petalo.jpg",
+      "style": "torn",
+      "createdAt": "2026-10-12"
+    },
+    {
+      "id": "arazzo-silenzio",
+      "title": "Arazzo Silenzio Botanico",
+      "category": "Pezzi Unici",
+      "description": "Un'opera tessile da parete irripetibile, sospesa a un ramo di legno levigato dal mare. Le variazioni di tensione del filo creano rilievi organici che cambiano volto al mutare della luce nella stanza.",
+      "materials": "Lino grezzo, cotone tinto con foglie di salvia, legno marino",
+      "hours": "34 ore",
+      "image": "assets/works/arazzo-silenzio.jpg",
+      "style": "polaroid",
+      "createdAt": "2026-09-24"
+    },
+    {
+      "id": "colletto-erbario",
+      "title": "Colletto Erbario",
+      "category": "Accessori",
+      "description": "Un piccolo gioiello tessile da annodare con nastro di cotone su camicie o abiti semplici. Ogni fogliolina è lavorata a mano libera con uncinetto sottilissimo per evocare le tavole botaniche d'archivio.",
+      "materials": "Cotone egiziano grezzo non sbiancato 100%",
+      "hours": "14 ore",
+      "image": "assets/works/colletto-erbario.jpg",
+      "style": "torn",
+      "createdAt": "2026-09-08"
+    }
+  ]
+}
